@@ -1,8 +1,8 @@
 ### Hi, I'm Saba 👋
 
-PhD candidate in computational biology at the **University of Queensland** ([Biosig Lab](https://biosig.lab.uq.edu.au/), supervised by Prof. David Ascher), also affiliated with NUST Islamabad and the Baker Heart and Diabetes Institute.
+PhD candidate in computational biology at the **University of Queensland** ([Biosig Lab](https://biosig.lab.uq.edu.au/), supervised by Prof. David Ascher), also affiliated with the Baker Heart and Diabetes Institute, Melbourne.
 
-I build machine-learning models and web tools for cardiotoxicity risk, looking at it from three angles: genetic variants, drugs, and metabolic disease. My background is in structure-based drug discovery and virtual screening.
+I work on machine-learning models and web tools for cardiotoxicity risk, looking at it from three angles: genetic variants, drugs, and metabolic disease. My background is in structure-based drug discovery and virtual screening.
 
 #### Web servers
 
