@@ -15,8 +15,4 @@ I work on machine-learning models and web tools for cardiotoxicity risk, looking
 - [**missense_mutations**](https://github.com/sabaiftkhar/missense_mutations): benchmarking 40 missense pathogenicity predictors on cardiomyopathy genes (reproducibility repo for the paper)
 
 #### Elsewhere
-
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![Biosig Lab](https://img.shields.io/badge/Biosig%20Lab-UQ-51247A?style=flat)](https://biosig.lab.uq.edu.au/)
